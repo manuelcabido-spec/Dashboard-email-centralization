@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-01T17:01:38Z",
+ "generated_at": "2026-12-02T06:01:51Z",
  "artifact_url": "https://claude.ai/code/artifact/d98e13e2-186e-49da-8f76-fb8ee341084c",
  "last_run": {
-  "claap": "2026-12-01",
-  "gmail": "2026-12-01",
-  "slack": "2026-12-01"
+  "claap": "2026-12-02",
+  "gmail": "2026-12-02",
+  "slack": "2026-12-02"
  },
  "sources": [
   {
@@ -143,6 +143,11 @@
   },
   {
    "date": "2026-12-01",
+   "abiertas": 258,
+   "gestionadas": 0
+  },
+  {
+   "date": "2026-12-02",
    "abiertas": 258,
    "gestionadas": 0
   }
