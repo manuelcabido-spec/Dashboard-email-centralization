@@ -4852,5 +4852,41 @@
   "owner": "manuel",
   "priority": "media",
   "id": "20a1685b86"
+ },
+ {
+  "title": "Marcos Garage: revisar la primera versión de la web enviada al dealer",
+  "quote": "hemos creado una primera versión de la web de su concesionario (a ventasmarcosgarage@gmail.com)",
+  "source": "gmail",
+  "source_url": "https://mail.google.com/mail/?authuser=manuel.cabido@infinit.com#all/1a23c689adaf4ded",
+  "source_label": "Email de product@ · 3 dic",
+  "counterpart": "Producto / Marcos Garage",
+  "company": "MARCOS GARAGE",
+  "date": "2026-12-03",
+  "created_at": "2026-12-03",
+  "last_seen_activity": "2026-12-03",
+  "due_hint": null,
+  "status": "pendiente",
+  "status_evidence": "Primera versión enviada al dealer el 3/12",
+  "owner": "manuel",
+  "priority": "media",
+  "id": "4ce45a03dd"
+ },
+ {
+  "title": "GSM Automoció: revisar la primera versión de la web enviada a Gerard",
+  "quote": "hemos creado una primera versión de la web de su concesionario (a gerard@gsmautomocio.com)",
+  "source": "gmail",
+  "source_url": "https://mail.google.com/mail/?authuser=manuel.cabido@infinit.com#all/1a23c2cc08e1558a",
+  "source_label": "Email de product@ · 3 dic",
+  "counterpart": "Producto / Gerard",
+  "company": "GSM AUTOMOCIO",
+  "date": "2026-12-03",
+  "created_at": "2026-12-03",
+  "last_seen_activity": "2026-12-03",
+  "due_hint": null,
+  "status": "pendiente",
+  "status_evidence": "Primera versión enviada al dealer el 3/12",
+  "owner": "manuel",
+  "priority": "media",
+  "id": "87f195471f"
  }
 ]
