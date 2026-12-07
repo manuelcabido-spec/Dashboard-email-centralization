@@ -4431,10 +4431,10 @@
   "company": "GTS AUTO",
   "date": "2026-11-16",
   "created_at": "2026-11-16",
-  "last_seen_activity": "2026-12-03",
+  "last_seen_activity": "2026-12-07",
   "due_hint": "esta semana",
   "status": "pendiente",
-  "status_evidence": "Petición de Swan del 16/11 · Movimiento nuevo en el hilo de Swan el 21/11 · Nuevo movimiento en el hilo de Swan el 25/11 (la petición sigue abierta)",
+  "status_evidence": "Petición de Swan del 16/11 · Movimiento nuevo en el hilo de Swan el 21/11 · Nuevo movimiento en el hilo de Swan el 25/11 (la petición sigue abierta) · Nuevo movimiento 7/12 en el ticket [1088390] desde credit@ — sigue abierta la petición de documentación de Swan",
   "owner": "manuel",
   "priority": "alta",
   "id": "8ca01c74c8"
@@ -5104,5 +5104,23 @@
   "owner": "manuel",
   "priority": "media",
   "id": "62c07390ed"
+ },
+ {
+  "title": "Avisar en #gps-avengers cuando el dealer esté onboarded y listo para enviarle el GPS",
+  "quote": "let us know when this dealer is onboarded and all clear for us to send GPS",
+  "source": "slack",
+  "source_url": "https://infinit-com.slack.com/archives/gps-avengers/onboarded-7dic",
+  "source_label": "Slack #gps-avengers · 7 dic",
+  "counterpart": "Lopamudra Jagdev",
+  "company": null,
+  "date": "2026-12-07",
+  "created_at": "2026-12-07",
+  "last_seen_activity": "2026-12-07",
+  "due_hint": null,
+  "status": "pendiente",
+  "status_evidence": "Mención de Lopamudra (7/12 13:12); identificar el dealer en el hilo",
+  "owner": "manuel",
+  "priority": "media",
+  "id": "0a818c86eb"
  }
 ]
