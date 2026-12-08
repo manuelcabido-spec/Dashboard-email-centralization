@@ -4254,7 +4254,7 @@
   "last_seen_activity": "2026-12-08",
   "due_hint": "esta semana",
   "status": "en_gestion",
-  "status_evidence": "La pasada automática de Swan mantiene la base en Notion; estas cuentas vencen entre el 13 y el 22 de noviembre · Pasada 16/11: Grupo Automotos Pilas vence hoy; DELTONA 18/11; UP’CARS 19/11 · Pasada 17/11: CAR STREET pasa a Final notice (límite 26/11); Jesús Juan Rodríguez Alcolea nuevo Action needed (18/12) · Reunión con Santa Pola Market Cars (Borja) agendada hoy 19/11 a las 17:00 con Jorge Llerena — dealer en Final notice vencido · Pasada 19/11 tarde: pasan a Final notice EVA FERRER ALCARAZ (25/11), Dream CARS (28/11) y GARCIA MESAS (28/11) · Pasada 20/11: vencen ya Alquila tu Vehículo AMB y Yuncar (21/11) y Bta Integral y Europe Automotor (22/11); cuenta nueva MOTOREVO CONCESIONARIO (Carlos, 18/02/2027) · Pasada 20/11 tarde: IRISH BUSINESS pasa a Final notice (29/11); GRADO MOTOR y Automart Benissa nuevo Action needed (21/12) · Pasada 23/11: NUEVA BETICA a Final notice (30/11); esta semana vencen Eva Ferrer (25), Car Street (26), Dream Cars y García Mesas (28), Irish Business (29) · Pasada 23/11 tarde: Auto Reparación Vidal y Autocasión Anan a Final notice (1 dic) · Khawla convocó \"SWAN suspension accounts - deadline\" para el lunes 30/11 a las 18:00 · Pasada 26/11: cuenta nueva ICMOTOR (Ivan, 24/02/2027); Car Street vence hoy · Pasada 30/11: Jesús Cambón (7/12) y Arretin Siglo XXI (6/12) pasan a Final notice; hoy reunión de suspensión a las 18:00 · Pasada 1/12 tarde: grupo gs 2005 (Moisés) pasa a Final notice (9/12); Romane (Swan) escribió a Khawla sobre el proceso de re-KYC (cc Manuel) · Pasada 4/12: cuenta nueva Auto Gucoso (3/1); inminentes Arretin (6/12), Cambón (7/12) y grupo gs 2005 (9/12); hoy reunión SWAN \"Deadline on NOK and WIP cases\" a las 15:00 · Pasada 5/12: Arretin vence MAÑANA 6/12; Jesús Cambón 7/12; grupo gs 2005 9/12 · Pasada 6/12: Arretin vence HOY 6/12; Jesús Cambón mañana 7/12; grupo gs 2005 9/12 · Pasada 7/12: Jesús Cambón vence HOY 7/12; grupo gs 2005 el 9/12 · Email Swan 7/12 a Khawla (cc Manuel): cuentas a suspender — estado por categoría y próximos pasos · Pasada 8/12: cuenta nueva CRS AUTOMOTIVE GROUP SL (Action needed, límite 8/3/2027); grupo gs 2005 vence mañana 9/12; Khawla pide seguimiento del ticket enviado a Swan (Romane/Pierre, cc Manuel)",
+  "status_evidence": "La pasada automática de Swan mantiene la base en Notion; estas cuentas vencen entre el 13 y el 22 de noviembre · Pasada 16/11: Grupo Automotos Pilas vence hoy; DELTONA 18/11; UP’CARS 19/11 · Pasada 17/11: CAR STREET pasa a Final notice (límite 26/11); Jesús Juan Rodríguez Alcolea nuevo Action needed (18/12) · Reunión con Santa Pola Market Cars (Borja) agendada hoy 19/11 a las 17:00 con Jorge Llerena — dealer en Final notice vencido · Pasada 19/11 tarde: pasan a Final notice EVA FERRER ALCARAZ (25/11), Dream CARS (28/11) y GARCIA MESAS (28/11) · Pasada 20/11: vencen ya Alquila tu Vehículo AMB y Yuncar (21/11) y Bta Integral y Europe Automotor (22/11); cuenta nueva MOTOREVO CONCESIONARIO (Carlos, 18/02/2027) · Pasada 20/11 tarde: IRISH BUSINESS pasa a Final notice (29/11); GRADO MOTOR y Automart Benissa nuevo Action needed (21/12) · Pasada 23/11: NUEVA BETICA a Final notice (30/11); esta semana vencen Eva Ferrer (25), Car Street (26), Dream Cars y García Mesas (28), Irish Business (29) · Pasada 23/11 tarde: Auto Reparación Vidal y Autocasión Anan a Final notice (1 dic) · Khawla convocó \"SWAN suspension accounts - deadline\" para el lunes 30/11 a las 18:00 · Pasada 26/11: cuenta nueva ICMOTOR (Ivan, 24/02/2027); Car Street vence hoy · Pasada 30/11: Jesús Cambón (7/12) y Arretin Siglo XXI (6/12) pasan a Final notice; hoy reunión de suspensión a las 18:00 · Pasada 1/12 tarde: grupo gs 2005 (Moisés) pasa a Final notice (9/12); Romane (Swan) escribió a Khawla sobre el proceso de re-KYC (cc Manuel) · Pasada 4/12: cuenta nueva Auto Gucoso (3/1); inminentes Arretin (6/12), Cambón (7/12) y grupo gs 2005 (9/12); hoy reunión SWAN \"Deadline on NOK and WIP cases\" a las 15:00 · Pasada 5/12: Arretin vence MAÑANA 6/12; Jesús Cambón 7/12; grupo gs 2005 9/12 · Pasada 6/12: Arretin vence HOY 6/12; Jesús Cambón mañana 7/12; grupo gs 2005 9/12 · Pasada 7/12: Jesús Cambón vence HOY 7/12; grupo gs 2005 el 9/12 · Email Swan 7/12 a Khawla (cc Manuel): cuentas a suspender — estado por categoría y próximos pasos · Pasada 8/12: cuenta nueva CRS AUTOMOTIVE GROUP SL (Action needed, límite 8/3/2027); grupo gs 2005 vence mañana 9/12; Khawla pide seguimiento del ticket enviado a Swan (Romane/Pierre, cc Manuel) · Tarde 8/12: ICONIC CARS SLU nueva (límite 8/1); TEAM CLIMENT y OSKIALIA pasan a Final notice (límite 16/12); 8 cuentas Overdue suspendidas hoy",
   "owner": "manuel",
   "priority": "alta",
   "id": "267e497e8b"
@@ -5158,5 +5158,41 @@
   "owner": "manuel",
   "priority": "media",
   "id": "b35853deae"
+ },
+ {
+  "title": "Gestionar la disputa bancaria de 6.297 € iniciada por el banco de un cliente (reenviada por Khawla)",
+  "quote": "Fwd: FW: Your customer's bank has initiated a €6,297 EUR dispute",
+  "source": "gmail",
+  "source_url": "https://mail.google.com/mail/#all/1a2562d083be1a4e",
+  "source_label": "Email de Khawla · 8 dic",
+  "counterpart": "Khawla Machkour",
+  "company": null,
+  "date": "2026-12-08",
+  "created_at": "2026-12-08",
+  "last_seen_activity": "2026-12-08",
+  "due_hint": "hoy",
+  "status": "pendiente",
+  "status_evidence": "Khawla lo reenvió directamente a Manuel el 8/12 por la tarde; identificar cliente y plazo de respuesta de la disputa",
+  "owner": "manuel",
+  "priority": "alta",
+  "id": "6b2504f831"
+ },
+ {
+  "title": "Contactar a los 8 dealers con cuenta Swan suspendida hoy (Overdue)",
+  "quote": "Swan ha suspendido hoy 8 cuentas que estaban Overdue: Autosport ILLESCAS, Lumiauto Murcia 87, Más kilómetros 69, CARS SELECTIONS, MOCARGAR, Concesionario Specialcars, JAVIER GARCIA AUTOMOCION y Autos G3",
+  "source": "slack",
+  "source_url": "https://infinit-com.slack.com/archives/D0B2F0C1R9C/swan-suspensiones-8dic",
+  "source_label": "Informe Swan (self-DM) · 8 dic",
+  "counterpart": "Radar Swan",
+  "company": null,
+  "date": "2026-12-08",
+  "created_at": "2026-12-08",
+  "last_seen_activity": "2026-12-08",
+  "due_hint": "esta semana",
+  "status": "pendiente",
+  "status_evidence": "Suspensión efectiva el 8/12; coordinar con Loreto/Benjamin la regularización de los que sean dealers de Manuel",
+  "owner": "manuel",
+  "priority": "alta",
+  "id": "4b1774aeba"
  }
 ]
