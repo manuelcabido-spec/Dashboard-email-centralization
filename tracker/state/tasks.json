@@ -5536,5 +5536,23 @@
   "owner": "manuel",
   "priority": "media",
   "id": "08b6548305"
+ },
+ {
+  "title": "Renting Credit: atender el fallo de la web que reporta Eduardo",
+  "quote": "fallo web",
+  "source": "gmail",
+  "source_url": "https://mail.google.com/mail/#all/1a2610d6de6e275e",
+  "source_label": "Email de Eduardo (Renting Credit) · 10 dic",
+  "counterpart": "Eduardo (Renting Credit)",
+  "company": "CARPENTUM SL (Renting Credit)",
+  "date": "2026-12-10",
+  "created_at": "2026-12-11",
+  "last_seen_activity": "2026-12-11",
+  "due_hint": "hoy",
+  "status": "pendiente",
+  "status_evidence": "Email directo a Manuel la noche del 10/12, tras recibir la primera versión de la web el 9/12 — revisar y pasar a product@ si procede",
+  "owner": "manuel",
+  "priority": "alta",
+  "id": "72240c80dc"
  }
 ]
