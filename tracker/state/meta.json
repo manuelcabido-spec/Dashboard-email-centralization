@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T06:01:14Z",
+ "generated_at": "2026-12-14T12:01:58Z",
  "artifact_url": "https://claude.ai/code/artifact/d98e13e2-186e-49da-8f76-fb8ee341084c",
  "last_run": {
   "claap": "2026-12-14",
@@ -168,8 +168,8 @@
   },
   {
    "date": "2026-12-14",
-   "abiertas": 302,
-   "gestionadas": 4
+   "abiertas": 307,
+   "gestionadas": 5
   }
  ]
 }
