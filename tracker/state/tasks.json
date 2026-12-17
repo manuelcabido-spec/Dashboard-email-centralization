@@ -5295,10 +5295,10 @@
   "company": "CARPENTUM SL (Renting Credit)",
   "date": "2026-12-09",
   "created_at": "2026-12-09",
-  "last_seen_activity": "2026-12-09",
+  "last_seen_activity": "2026-12-17",
   "due_hint": "esta semana",
   "status": "pendiente",
-  "status_evidence": "Email del 9/12 a Manuel (cc Eduardo y financiero)",
+  "status_evidence": "Email del 9/12 a Manuel (cc Eduardo y financiero) · 17/12 05:18 Patricia (Fieldground) envió el ejemplo pendiente: AUTORIZACION PROVISIONAL 0724NJT, con el formato y la dirección a la que se envía — ya se puede montar la automatización",
   "owner": "manuel",
   "priority": "media",
   "id": "6c537cfc53"
