@@ -5043,10 +5043,10 @@
   "company": "AUTOMOVILES QUINTANA SL",
   "date": "2026-12-07",
   "created_at": "2026-12-07",
-  "last_seen_activity": "2026-12-14",
+  "last_seen_activity": "2026-12-18",
   "due_hint": "hoy",
-  "status": "pendiente",
-  "status_evidence": "Recordatorio del 7/12: Loreto/Benjamin actúan según decision tree; vigilar como CSM del dealer · 14/12: dealer pide extensión hasta el lunes para un coche (fondos en camino); Lopamudra confirma loan due 21/12",
+  "status": "gestionado",
+  "status_evidence": "Recordatorio del 7/12: Loreto/Benjamin actúan según decision tree; vigilar como CSM del dealer · 14/12: dealer pide extensión hasta el lunes para un coche (fondos en camino); Lopamudra confirma loan due 21/12 · 17/12 18:27 PandaDoc: \"Renovación Quintana\" completado por todos (firmó José María Aguilar Montes) — FIRMADO",
   "owner": "esperando",
   "priority": "alta",
   "id": "1c8316d6c9"
