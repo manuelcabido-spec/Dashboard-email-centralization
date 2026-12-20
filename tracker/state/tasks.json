@@ -6562,5 +6562,23 @@
   "owner": "esperando",
   "priority": "media",
   "id": "9a397a9526"
+ },
+ {
+  "title": "Carbrothers: pago Stripe de 500 € rechazado (incorrect_number) — pedir al dealer que corrija la tarjeta en Hyperline",
+  "quote": "Payment on Stripe with amount 500.00 has been failed ... Your card number is incorrect.",
+  "source": "slack",
+  "source_url": "https://app.hyperline.co/app/invoices/inv_zQr52upLxTyC1f",
+  "source_label": "#payment-error-monitoring · 19 dic 21:12",
+  "counterpart": "",
+  "company": "CARBROTHERS AUTOMOCION SL",
+  "date": "2026-12-20",
+  "created_at": "2026-12-20",
+  "last_seen_activity": "2026-12-20",
+  "due_hint": "lunes",
+  "status": "pendiente",
+  "status_evidence": "Tarjeta con número incorrecto registrada en Hyperline",
+  "owner": "manuel",
+  "priority": "media",
+  "id": "7df1592fc1"
  }
 ]
