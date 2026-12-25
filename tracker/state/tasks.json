@@ -6825,10 +6825,10 @@
   "company": "CANO&AZOR MOTORS",
   "date": "2026-12-22",
   "created_at": "2026-12-22",
-  "last_seen_activity": "2026-12-23",
+  "last_seen_activity": "2026-12-25",
   "due_hint": "hoy/mañana",
   "status": "pendiente",
-  "status_evidence": "Uday lo reporta el 22/12 11:41 y a las 12:02 insiste con 'Any update?' — el multiposting está parado hasta confirmarlas con el dealer · 23/12 15:49: segundo 'Any update?' de Uday — la verificación con el dealer sigue pendiente (estancada)",
+  "status_evidence": "Uday lo reporta el 22/12 11:41 y a las 12:02 insiste con 'Any update?' — el multiposting está parado hasta confirmarlas con el dealer · 23/12 15:49: segundo 'Any update?' de Uday — la verificación con el dealer sigue pendiente (estancada) · 25/12: Coches.net está en mantenimiento — Uday pausa el trabajo y avisará cuando vuelva",
   "owner": "manuel",
   "priority": "alta",
   "id": "7debfe2c25"
@@ -7336,5 +7336,23 @@
   "owner": "manuel",
   "priority": "alta",
   "id": "09f0837f0f"
+ },
+ {
+  "title": "MRS CARS: fecha de renovación alcanzada (25/12) — seguir el bloqueo de línea y lanzar la renovación",
+  "quote": "The following Premium clients have reached their renewal date. Please block their credit line. MRS CARS (Starter) – Stage: Active - Renewal Credit Analysis – renewal date 25 Dec 2026",
+  "source": "slack",
+  "source_url": "https://infinit-com.slack.com/archives/renewal/mrs-cars-2512",
+  "source_label": "#renewal · Khawla 25/12",
+  "counterpart": "Khawla Machkour",
+  "company": "MRS CARS",
+  "date": "2026-12-25",
+  "created_at": "2026-12-25",
+  "last_seen_activity": "2026-12-25",
+  "due_hint": "ya",
+  "status": "pendiente",
+  "status_evidence": "Recordatorio del 25/12: risk/loan-ops bloquean la línea según el decision tree; como CSM, contactar al dealer y encarrilar la renovación",
+  "owner": "manuel",
+  "priority": "alta",
+  "id": "3eaa9cd7c9"
  }
 ]
