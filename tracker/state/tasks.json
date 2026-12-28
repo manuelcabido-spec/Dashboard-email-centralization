@@ -7062,7 +7062,7 @@
   "last_seen_activity": "2026-12-28",
   "due_hint": "esta semana",
   "status": "en_gestion",
-  "status_evidence": "Petición del 23/12 — el equipo de web está bloqueado hasta recibir los materiales · 23/12 12:19: Victor respondió al correo de Gabriela y ella deja a Manuel al frente hasta el 12/01 · 24/12 8:58: Victor dice que ya envió todo a Gabriela — revisar su buzón y pedirle solo lo que falte · 24/12 14:59: Victor reenvió directamente a Manuel todos los materiales (adjuntos) — pasárselos a Charushila para arrancar la web · 28/12 12:14: Charushila mantiene Victor Heredia EN HOLD porque aún no le han llegado los detalles — reenviarle los materiales que el dealer mandó el 24/12",
+  "status_evidence": "Petición del 23/12 — el equipo de web está bloqueado hasta recibir los materiales · 23/12 12:19: Victor respondió al correo de Gabriela y ella deja a Manuel al frente hasta el 12/01 · 24/12 8:58: Victor dice que ya envió todo a Gabriela — revisar su buzón y pedirle solo lo que falte · 24/12 14:59: Victor reenvió directamente a Manuel todos los materiales (adjuntos) — pasárselos a Charushila para arrancar la web · 28/12 12:14: Charushila mantiene Victor Heredia EN HOLD porque aún no le han llegado los detalles — reenviarle los materiales que el dealer mandó el 24/12 · 28/12 17:20: Alejandra subió al canal los detalles del dealer (no tiene contrato de compraventa, modelo de factura 73, modelo 036 + DNI, les gustó el simulador) — confirmar con Charushila que ya puede quitar el HOLD",
   "owner": "manuel",
   "priority": "media",
   "id": "834307c01f"
@@ -7426,5 +7426,23 @@
   "owner": "esperando",
   "priority": "media",
   "id": "1f256ea795"
+ },
+ {
+  "title": "UNIKCARMOTOR: T&Cs firmados por todas las partes — verificar activación de la línea",
+  "quote": "'Terminos y condiciones UNIKCARMOTOR SL' document has been completed by all participants (Álvaro Ruiz de la Hermosa firmó el 28/12 13:03)",
+  "source": "gmail",
+  "source_url": "https://app.pandadoc.eu/a/#/documents/YR6MGR5iS6Pc3euFxteCN2",
+  "source_label": "PandaDoc · 28/12",
+  "counterpart": "Álvaro Ruiz de la Hermosa",
+  "company": "UNIKCARMOTOR",
+  "date": "2026-12-28",
+  "created_at": "2026-12-28",
+  "last_seen_activity": "2026-12-28",
+  "due_hint": null,
+  "status": "pendiente",
+  "status_evidence": "Firma completada; siguiente paso: subir el firmado a Drive/HubSpot y comprobar que la línea queda activa",
+  "owner": "manuel",
+  "priority": "media",
+  "id": "4b300aaaea"
  }
 ]
