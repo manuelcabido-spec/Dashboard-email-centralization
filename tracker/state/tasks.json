@@ -6069,12 +6069,12 @@
   "company": "FELON CARS SL",
   "date": "2026-12-15",
   "created_at": "2026-12-15",
-  "last_seen_activity": "2026-12-26",
+  "last_seen_activity": "2026-12-29",
   "due_hint": "esta semana",
   "status": "pendiente",
-  "status_evidence": "El banco rechazó la tarjeta; el dealer debe revisar con su banco o actualizar el método de pago · 17/12 15:12: segundo rechazo del cargo de 500 € (card_declined) · 24/12 15:01: tercer intento de cobro de 500€ fallido (card_declined) — ver factura inv_Mel0FiiBjSDcF4 en Hyperline · 26/12 15:04: CUARTO intento de cobro de 500€ fallido (card_declined) — el dealer debe cambiar la tarjeta o pagar por otra vía",
+  "status_evidence": "El banco rechazó la tarjeta; el dealer debe revisar con su banco o actualizar el método de pago · 17/12 15:12: segundo rechazo del cargo de 500 € (card_declined) · 24/12 15:01: tercer intento de cobro de 500€ fallido (card_declined) — ver factura inv_Mel0FiiBjSDcF4 en Hyperline · 26/12 15:04: CUARTO intento de cobro de 500€ fallido (card_declined) — el dealer debe cambiar la tarjeta o pagar por otra vía · 29/12: ESCALADA — el pago de 500€ falló el 27/12 con debit_authorization_revoked: el cliente revocó la autorización de débito; hay que contactar al dealer, entender el motivo y recoger un nuevo mandato antes de reintentar",
   "owner": "manuel",
-  "priority": "media",
+  "priority": "alta",
   "id": "4d79027e70"
  },
  {
@@ -7115,8 +7115,8 @@
   "created_at": "2026-12-23",
   "last_seen_activity": "2026-12-29",
   "due_hint": "esta semana",
-  "status": "pendiente",
-  "status_evidence": "Gabriela pidió no perderlo de vista (9:00) y Elisa respondió a las 11:50 con los ajustes que quieren en la web · 23/12: OOO de Eduard (Rattix) del 24 al 27 — retomar el lunes 28 · 24/12: top menu y blog live (Charushila); para la campaña de Navidad hace falta del cliente: lista de vehículos con links, sticker PNG, banners desktop/móvil, texto y fechas · 29/12 12:50: Elisa pasó las dudas de marketing sobre las imágenes de la campaña (formato .webp/.jpg/.png y medidas) — responder las especificaciones o pedírselas a Charushila",
+  "status": "en_gestion",
+  "status_evidence": "Gabriela pidió no perderlo de vista (9:00) y Elisa respondió a las 11:50 con los ajustes que quieren en la web · 23/12: OOO de Eduard (Rattix) del 24 al 27 — retomar el lunes 28 · 24/12: top menu y blog live (Charushila); para la campaña de Navidad hace falta del cliente: lista de vehículos con links, sticker PNG, banners desktop/móvil, texto y fechas · 29/12 12:50: Elisa pasó las dudas de marketing sobre las imágenes de la campaña (formato .webp/.jpg/.png y medidas) — responder las especificaciones o pedírselas a Charushila · 29/12 16:44: Manuel respondió a Elisa con las medidas y formatos de los banners (ordenador 4000px, etc.) — queda que marketing envíe las imágenes de la campaña",
   "owner": "manuel",
   "priority": "media",
   "id": "f7af07e034"
@@ -7462,5 +7462,23 @@
   "owner": "manuel",
   "priority": "media",
   "id": "fd764401d9"
+ },
+ {
+  "title": "Responder a Alejandra: quién cubre billing/renovaciones con Loreto OOO",
+  "quote": "Loreto is OOO… not sure who's covering for billing here @Manuel Cabido",
+  "source": "slack",
+  "source_url": "https://app.slack.com/client/T06ANT1QPN3/renewal-es/20261229-1624",
+  "source_label": "#renewal-es · Alejandra 29/12 16:24",
+  "counterpart": "Alejandra Vivas González",
+  "company": null,
+  "date": "2026-12-29",
+  "created_at": "2026-12-29",
+  "last_seen_activity": "2026-12-29",
+  "due_hint": "cuanto antes (renovaciones activas esta semana)",
+  "status": "pendiente",
+  "status_evidence": "Alejandra no sabe quién cubre billing durante las vacaciones de Loreto; confirmarle el responsable (plan de cobertura navideña) para no frenar las renovaciones en checkout",
+  "owner": "manuel",
+  "priority": "media",
+  "id": "c5568c4bfc"
  }
 ]
