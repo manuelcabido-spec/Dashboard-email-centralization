@@ -7113,10 +7113,10 @@
   "company": "RATTIX",
   "date": "2026-12-23",
   "created_at": "2026-12-23",
-  "last_seen_activity": "2026-12-24",
+  "last_seen_activity": "2026-12-29",
   "due_hint": "esta semana",
   "status": "pendiente",
-  "status_evidence": "Gabriela pidió no perderlo de vista (9:00) y Elisa respondió a las 11:50 con los ajustes que quieren en la web · 23/12: OOO de Eduard (Rattix) del 24 al 27 — retomar el lunes 28 · 24/12: top menu y blog live (Charushila); para la campaña de Navidad hace falta del cliente: lista de vehículos con links, sticker PNG, banners desktop/móvil, texto y fechas",
+  "status_evidence": "Gabriela pidió no perderlo de vista (9:00) y Elisa respondió a las 11:50 con los ajustes que quieren en la web · 23/12: OOO de Eduard (Rattix) del 24 al 27 — retomar el lunes 28 · 24/12: top menu y blog live (Charushila); para la campaña de Navidad hace falta del cliente: lista de vehículos con links, sticker PNG, banners desktop/móvil, texto y fechas · 29/12 12:50: Elisa pasó las dudas de marketing sobre las imágenes de la campaña (formato .webp/.jpg/.png y medidas) — responder las especificaciones o pedírselas a Charushila",
   "owner": "manuel",
   "priority": "media",
   "id": "f7af07e034"
@@ -7329,10 +7329,10 @@
   "company": "AUTOTRADER LEVANTE",
   "date": "2026-12-24",
   "created_at": "2026-12-24",
-  "last_seen_activity": "2026-12-24",
+  "last_seen_activity": "2026-12-29",
   "due_hint": "hoy/mañana",
   "status": "pendiente",
-  "status_evidence": "Dos solicitudes de test-drive el 24/12 (16:11 y 16:20); los appraisal test drives ya están hechos (Sinthujan 16:26/16:30)",
+  "status_evidence": "Dos solicitudes de test-drive el 24/12 (16:11 y 16:20); los appraisal test drives ya están hechos (Sinthujan 16:26/16:30) · 29/12: la renovación llegó a su fecha (reminder #renewal) — está en Renewal Checkout; vigilar que el dealer complete el checkout o se bloquee la línea",
   "owner": "manuel",
   "priority": "alta",
   "id": "09f0837f0f"
@@ -7444,5 +7444,23 @@
   "owner": "manuel",
   "priority": "media",
   "id": "4b300aaaea"
+ },
+ {
+  "title": "Automóviles Quintana: perseguir firmas internas de las Specific Conditions (Benjamin Fossaert y Julio Melguizo) y guardar el pack en Drive Locals",
+  "quote": "AUTOMOVILES QUINTANA SL (renewal, 21/12/2026) — Specific Conditions signed by the dealer only: Benjamin Fossaert (INFINIT IP) and Julio Melguizo (Infinit Capital) still need to sign. Once fully signed, please save the pack in Drive Locals",
+  "source": "slack",
+  "source_url": "https://docs.google.com/spreadsheets/d/1A6BpZssOGw85x-5KVTNtCk7-nqhHW8EPg4rHgGWYQXA/edit",
+  "source_label": "#csm-masters · T&Cs sanity check 29/12",
+  "counterpart": "Khawla Machkour",
+  "company": "AUTOMOVILES QUINTANA",
+  "date": "2026-12-29",
+  "created_at": "2026-12-29",
+  "last_seen_activity": "2026-12-29",
+  "due_hint": "esta semana",
+  "status": "pendiente",
+  "status_evidence": "El dealer ya firmó; faltan las dos firmas internas — pedirlas a Benjamin y Julio y al completarse subir el pack a Drive Locals",
+  "owner": "manuel",
+  "priority": "media",
+  "id": "fd764401d9"
  }
 ]
