@@ -7113,11 +7113,11 @@
   "company": "RATTIX",
   "date": "2026-12-23",
   "created_at": "2026-12-23",
-  "last_seen_activity": "2026-12-29",
+  "last_seen_activity": "2026-12-30",
   "due_hint": "esta semana",
   "status": "en_gestion",
-  "status_evidence": "Gabriela pidió no perderlo de vista (9:00) y Elisa respondió a las 11:50 con los ajustes que quieren en la web · 23/12: OOO de Eduard (Rattix) del 24 al 27 — retomar el lunes 28 · 24/12: top menu y blog live (Charushila); para la campaña de Navidad hace falta del cliente: lista de vehículos con links, sticker PNG, banners desktop/móvil, texto y fechas · 29/12 12:50: Elisa pasó las dudas de marketing sobre las imágenes de la campaña (formato .webp/.jpg/.png y medidas) — responder las especificaciones o pedírselas a Charushila · 29/12 16:44: Manuel respondió a Elisa con las medidas y formatos de los banners (ordenador 4000px, etc.) — queda que marketing envíe las imágenes de la campaña",
-  "owner": "manuel",
+  "status_evidence": "Gabriela pidió no perderlo de vista (9:00) y Elisa respondió a las 11:50 con los ajustes que quieren en la web · 23/12: OOO de Eduard (Rattix) del 24 al 27 — retomar el lunes 28 · 24/12: top menu y blog live (Charushila); para la campaña de Navidad hace falta del cliente: lista de vehículos con links, sticker PNG, banners desktop/móvil, texto y fechas · 29/12 12:50: Elisa pasó las dudas de marketing sobre las imágenes de la campaña (formato .webp/.jpg/.png y medidas) — responder las especificaciones o pedírselas a Charushila · 29/12 16:44: Manuel respondió a Elisa con las medidas y formatos de los banners (ordenador 4000px, etc.) — queda que marketing envíe las imágenes de la campaña · 30/12 09:33: Elisa confirma que Coches y Motos ya aparecen separados en el menú y pasa las specs a su marketing — esperando las imágenes de la campaña",
+  "owner": "esperando",
   "priority": "media",
   "id": "f7af07e034"
  },
@@ -7480,5 +7480,23 @@
   "owner": "manuel",
   "priority": "media",
   "id": "c5568c4bfc"
+ },
+ {
+  "title": "Albir Exotic Cars: solicitud de proveedor ZGD MOTOR SL en Know Your Supplier — seguir la aprobación",
+  "quote": "New request from ALBIR EXOTIC CARS SL for supplier 'ZGD MOTOR SL' (ES B72751878). 2 document(s) saved in the back office",
+  "source": "slack",
+  "source_url": "https://admin.app.infinit.cc/companies/company_8bd129c29e0241b89f1bdb4622e98f57",
+  "source_label": "#know-your-supplier-process · 30/12 09:42",
+  "counterpart": "Roberto Abad Milagro",
+  "company": "ALBIR EXOTIC CARS",
+  "date": "2026-12-30",
+  "created_at": "2026-12-30",
+  "last_seen_activity": "2026-12-30",
+  "due_hint": null,
+  "status": "pendiente",
+  "status_evidence": "Risk (Roberto/Nino) evalúa el proveedor; vigilar que no se quede parado y avisar al dealer del resultado",
+  "owner": "esperando",
+  "priority": "media",
+  "id": "d295b75e2b"
  }
 ]
